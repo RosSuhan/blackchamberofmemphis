@@ -79,6 +79,9 @@ export const menuList : NavigationMenuItem[] = [
             {
                 name: 'Boomin-U',
                 path: '/events/boomin'
+            },{
+                name: 'Business Booster',
+                path: '/programs/bba-bus-booster'
             }
         ]
     },{
