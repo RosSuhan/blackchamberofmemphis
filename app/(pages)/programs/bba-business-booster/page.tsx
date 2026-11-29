@@ -6,7 +6,7 @@ import OneCtaButtonRow from "@/components/callToAction/OneCtaButtonRow";
 import QuoteHighlightBlock from "@/components/WordImageBlocks/QuoteHighlightBlock";
 
 export default function bbaBusinessBooster(){
-    const boosterFormLink = 'https://docs.google.com/document/d/1F_yIlBFrlJUSz2J4WMjw6M9B9WwdHkiPjCMYQsRJcpg/edit?tab=t.wa8lmhg8k2y'
+    const boosterFormLink = 'https://docs.google.com/forms/d/e/1FAIpQLSfaYM8MFbnGPn886Q7QxU5kfwiJG1E8C-PF0aD-iZ4F6NUJiw/viewform?usp=send_form'
 
     const boosterCTALink = [
         {
