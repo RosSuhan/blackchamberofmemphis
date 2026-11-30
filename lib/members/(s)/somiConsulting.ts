@@ -5,7 +5,7 @@ export const somiConsulting : MembersListType = {
     id : "somi-consulting",
     businessName : "Somi Consulting",
     bannerImage : "",
-    profileLogo : "Black-chamber-of-Memphis",
+    profileLogo : "somi-consulting",
     profileDescription : "SOMI Consulting is a Memphis-based management consulting and leadership development firm helping businesses, nonprofits and organisations strengthen leadership, improve operations and turn strategy into action. Founded by Ewea Pettis, the firm provides executive advisory, organisational consulting, leadership development and operational excellence services designed to create clarity, alignment and sustainable organisational growth.",
     profileCategory : [
         "professional-legal-financial-services",  
