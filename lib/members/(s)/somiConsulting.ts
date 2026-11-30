@@ -31,7 +31,16 @@ export const somiConsulting : MembersListType = {
         'nonprofit consulting',
         'nonprofit advisory'
     ],
-    profileBusinessDescription : ``,
+    profileBusinessDescription : `
+        <p>SOMI Consulting is a Memphis-based management consulting and leadership development firm helping businesses, nonprofits and organisations navigate growth, strengthen leadership and improve organisational effectiveness.</p>
+        <p>Founded by Ewea Pettis, Founder and Executive Advisor, SOMI Consulting brings more than 19 years of experience across corporate operations, manufacturing, supply chain and nonprofit leadership. The firm takes a practical, systems-driven approach to organisational challenges, recognising that even talented teams can struggle when responsibilities are unclear, decisions are delayed, processes are inefficient or organisational structures no longer support growth.</p>
+        <p>SOMI Consulting helps leadership teams identify and address these challenges through a combination of management consulting, strategic advisory, leadership development and operational improvement.</p>
+        <p><strong>Management & Organisational Consulting</strong> focuses on strengthening organisational structures, clarifying responsibilities, improving accountability and enhancing overall operational performance. The goal is to create systems that allow people and teams to work more effectively.</p>
+        <p><strong>Leadership Development & Corporate Training</strong> equips managers and executives with practical tools to lead teams, strengthen decision-making and improve organisational execution. Through workshops, facilitation and leadership conversations, SOMI helps leaders develop the capabilities needed to guide their organisations through change and growth.</p>
+        <p><strong>Strategic Planning & Execution</strong> helps organisations translate their goals and vision into clear priorities, actionable plans and measurable outcomes. This includes strengthening leadership alignment and ensuring that strategy is supported by the structures and processes needed for implementation.</p>
+        <p><strong>Operational Excellence & Process Improvement</strong> focuses on identifying inefficiencies, improving workflows, clarifying decision-making and building sustainable systems that support consistent performance.</p>
+        <p>SOMI Consulting also provides executive advisory, organisational assessments, leadership workshops, professional speaking, executive roundtables and facilitated leadership conversations. These engagements help organisations understand where challenges exist, align their teams and develop practical approaches to moving forward.</p>
+        <p>With a focus on moving organisations from complexity to clarity and from strategy to execution, SOMI Consulting helps leaders build stronger systems, more aligned teams and organisations better equipped for sustainable growth.</p>`,
     gallery : [
         // {image : "", alt : "", width : 100, height: 100}
     ],
