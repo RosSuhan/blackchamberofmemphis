@@ -178,7 +178,7 @@ export default function CategoryContactRow({
 
             <ShareButton
                 shareTitle={businessName}
-                shareText={businessDescription}
+                shareText={"Take a look at this business I discovered! Explore their profile in the Black Chamber of Memphis Business Directory."}
                 buttonTextColor = {'var(--darkGold)'}
             />
         </section>
