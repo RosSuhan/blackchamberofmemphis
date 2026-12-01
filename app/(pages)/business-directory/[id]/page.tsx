@@ -66,6 +66,7 @@ export default async function NewMemberPage({ params }: Props){
 
             <CategoryContactRow
                 businessName = {selectedMember?.businessName}
+                businessDescription = {selectedMember?.profileDescription}
                 sharePath = {selectedMember.id}
                 // categoryList = {selectedCategories}
                 addressLink = {selectedMember.addressLink}

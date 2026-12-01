@@ -56,21 +56,19 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               '@context': 'https://schema.org',
-              '@type': ['Organization', 'LocalBusiness'],
+              '@type': 'Organization',
+              '@id': 'https://blackchamberofmemphis.org/#organization',
               name: 'Black Chamber of Memphis',
               alternateName: ['BCOM', 'Black Chamber Memphis'],
               url: 'https://blackchamberofmemphis.org',
               logo: 'https://blackchamberofmemphis.org/assets/BCM-Logo_Full-Color-Black-Text.webp',
-              sameAs: [
-                'https://www.facebook.com/BCOMemphis',
-                'https://www.linkedin.com/company/bcomemphis/',
-                'https://www.instagram.com/bcomemphis/',
-                'https://www.youtube.com/@BlackChamberofMemphis',
-                'https://twitter.com/BBAMemphis',
-              ],
+              description:
+                'The Black Chamber of Memphis empowers Black-owned businesses and entrepreneurs through advocacy, education, and strategic networking across Greater Memphis.',
+              foundingDate: '1970',
+              telephone: '+1-901-800-8041',
               contactPoint: {
                 '@type': 'ContactPoint',
-                telephone: '+1-901-636-9300', 
+                telephone: '+1-901-800-8041', 
                 contactType: 'Customer Service',
                 areaServed: 'US',
                 availableLanguage: 'English',
@@ -83,21 +81,31 @@ export default function RootLayout({
                 postalCode: '38126',
                 addressCountry: 'US',
               },
-              foundingDate: '1970',
+              location: {
+                '@type': 'Place',
+                // '@id': 'https://blackchamberofmemphis.org/#physical-location',
+                name: 'Black Chamber of Memphis',
+                geo: {
+                  '@type': 'GeoCoordinates',
+                  latitude : 35.1371971,
+                  longitude: -90.0457495,
+                },
+                hasMap: 'https://www.google.com/maps/place/?q=place_id:ChIJM3w4WY9-1YcRL1iOJkBDdb4'
+              }, 
+
               areaServed: {
                 '@type': 'AdministrativeArea',
                 name: 'Greater Memphis, Tennessee',
               },
-              // founder: {
-                // '@type': 'Person',
-                // name: 'Black Business Association Leadership', // or Chamber founder’s name if preferred
-              // },
-              description:
-                'The Black Chamber of Memphis empowers Black-owned businesses and entrepreneurs through advocacy, education, and strategic networking across Greater Memphis.',
-              numberOfEmployees: {
-                '@type': 'QuantitativeValue',
-                value: 5,
-              }, 
+
+              sameAs: [
+                'https://www.facebook.com/BCOMemphis',
+                'https://www.linkedin.com/company/bcomemphis/',
+                'https://www.instagram.com/bcomemphis/',
+                'https://www.youtube.com/@BlackChamberofMemphis',
+                'https://twitter.com/BBAMemphis',
+              ],
+              
               knowsAbout: [
                 'Black-owned businesses',
                 'Minority entrepreneurship',
@@ -106,7 +114,7 @@ export default function RootLayout({
                 'Small business advocacy',
                 'Workforce development',
               ],
-              '@id':'https://blackchamberofmemphis.org/#organization',
+
               hasOfferCatalog: {
                 '@type': 'OfferCatalog',
                 name: 'Business Support Programs',
@@ -154,6 +162,15 @@ export default function RootLayout({
                     }
                   }
                 ],
+              },
+              // founder: {
+                // '@type': 'Person',
+                // name: 'Black Business Association Leadership', // or Chamber founder’s name if preferred
+              // },
+              
+              numberOfEmployees: {
+                '@type': 'QuantitativeValue',
+                value: 5,
               },
               department: [
                 {

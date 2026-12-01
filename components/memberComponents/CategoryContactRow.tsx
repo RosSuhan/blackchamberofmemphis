@@ -7,12 +7,14 @@ import { BaselineMail } from '../icons/MailIcon'
 import { Phone } from '../icons/Phone'
 import { TwitterStroke12 } from '../icons/TwitterIcon'
 import { Youtube } from '../icons/YoutubeIcon'
+import ShareButton from '../ShareComponent/page'
 import BusHourComp from './BusHourComp'
 import style from './CategoryContactRow.module.css'
 import SharePageComp from './SharePageComp'
 
 type CategoryContactRowProp = {
     businessName : string
+    businessDescription : string
     sharePath : string
     // categoryList? : {name : string, id : string}[]
     addressLink? : string
@@ -30,6 +32,7 @@ type CategoryContactRowProp = {
 
 export default function CategoryContactRow({
     businessName,
+    businessDescription,
     sharePath,
     // categoryList,
     addressLink,
@@ -168,8 +171,14 @@ export default function CategoryContactRow({
                 />
             )}
 
-            <SharePageComp
+            {/* <SharePageComp
                 path = {sharePath}
+                buttonTextColor = {'var(--darkGold)'}
+            /> */}
+
+            <ShareButton
+                shareTitle={businessName}
+                shareText={businessDescription}
                 buttonTextColor = {'var(--darkGold)'}
             />
         </section>
