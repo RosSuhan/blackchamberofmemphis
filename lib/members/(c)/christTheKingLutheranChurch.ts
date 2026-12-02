@@ -8,7 +8,7 @@ export const christTheKingLutheranChurch : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Christ the King Catholic Church is a parish community in Memphis, Tennessee, dedicated to worship, spiritual formation, and service rooted in the traditions of the Catholic faith. The church offers weekly Mass, sacraments, faith education, and ministries that support spiritual growth, fellowship, and vibrant community engagement.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

@@ -8,7 +8,7 @@ export const theMemphisChallenge : MembersListType = {
     profileLogo : "memphis-challenge",
     profileDescription : "Memphis Challenge is a nonprofit leadership development organization that prepares high-achieving high school students for college, careers, and community leadership through mentoring, professional development, and educational enrichment. Since 1989, the organization has inspired and developed future Memphis leaders by equipping students with the skills, confidence, and opportunities needed for lifelong success.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "training-workshops",
     ],
     profileSubCategory : [
         "nonprofit-organizations",

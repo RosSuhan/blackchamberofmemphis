@@ -8,7 +8,7 @@ export const fspEnterprises : MembersListType = {
     profileLogo : "fsp-enterprises",
     profileDescription : "FSP Enterprises is a personal and professional development consulting firm that empowers individuals, entrepreneurs, and business leaders through leadership, business, and life coaching. The company specializes in soft skills development that strengthens confidence, communication, leadership, and long-term success.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "training-workshops",
     ],
     profileSubCategory : [
         'corporate-training',

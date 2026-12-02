@@ -8,7 +8,7 @@ export const trueFellowshipMinisries : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "True Fellowship Ministries is a Memphis-based Christian ministry dedicated to faith, fellowship, servant leadership, and community engagement. Led by Pastor Timothy J. Bowers, Sr., the ministry promotes spiritual growth, meaningful relationships, and community involvement through faith-centered activities and outreach.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "church",

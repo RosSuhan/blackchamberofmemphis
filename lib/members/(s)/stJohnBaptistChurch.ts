@@ -8,7 +8,7 @@ export const stJohnBaptistChurch : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "St. John Baptist Church is a historic Memphis congregation dedicated to worship, biblical teaching, and community fellowship. Through weekly worship services, Christian education programs, and ministry activities, the church encourages spiritual growth and provides a welcoming place for individuals and families seeking to deepen their relationship with God.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

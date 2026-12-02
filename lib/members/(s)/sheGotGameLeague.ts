@@ -9,7 +9,7 @@ export const sheGotGameLeague : MembersListType = {
     profileDescription : "She Got Game League is a Memphis-founded women’s and youth basketball platform offering semi-pro games, youth mentorship, scholarships, and community-driven empowerment.",
     profileCategory : [
         "sports-recreation-leisure",
-        "community-faith-nonprofit-services",
+        "community-organizations",
     ],
     profileSubCategory : [
         "youth-services",

@@ -8,7 +8,7 @@ export const salemGilfieldBaptistChurch : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Salem Gilfield Baptist Church is a historic Memphis congregation dedicated to worship, biblical teaching, and community fellowship. Through worship services, Sunday School, and ministry programs, the church encourages spiritual growth while serving as a supportive faith community for individuals and families.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

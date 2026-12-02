@@ -8,7 +8,7 @@ export const agapeChildFamilyServices : MembersListType = {
     profileLogo : "agape",
     profileDescription : "Agape Child & Family Services is a faith-based nonprofit in Memphis offering adoption, foster care prevention, counseling, homelessness support, workforce readiness, educational programs, and spiritual care to under-resourced families.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "community-organizations",
         "health-medical-wellness-services"
     ],
     profileSubCategory : [

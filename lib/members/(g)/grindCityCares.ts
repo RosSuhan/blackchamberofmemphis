@@ -8,7 +8,7 @@ export const grindCityCares : MembersListType = {
     profileLogo : "grind-city-cares",
     profileDescription : "Grind City Cares was founded to empower underserved communities by expanding access to resources, addressing urgent social needs, and uniting partners to create meaningful opportunities for individuals and families to thrive.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "community-organizations",
     ],
     profileSubCategory : [
         "nonprofit-organizations",

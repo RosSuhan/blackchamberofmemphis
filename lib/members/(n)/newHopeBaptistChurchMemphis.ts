@@ -8,7 +8,7 @@ export const newHopeBaptistChurchMemphis : MembersListType = {
     profileLogo : "new-hope-of-memphis",
     profileDescription : "New Hope Baptist Church of Memphis is a welcoming Christian congregation committed to spreading the Gospel, strengthening faith through worship and discipleship, and building a supportive community of believers.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

@@ -10,7 +10,6 @@ export const abundantLifeWellness : MembersListType = {
     profileCategory : [
         "professional-legal-financial-services",
         "marketing-advertising-digital-services",
-        "community-faith-nonprofit-services",
     ],
     profileSubCategory : [
         "consultants",

@@ -9,7 +9,7 @@ export const beaconOfHope : MembersListType = {
     profileDescription : "A Beacon of Hope Home Care offers 24/7 compassionate in-home support—from personalized care for seniors and new parents, to postpartum family support, immigration documentation help, and convenient diagnostic and DNA testing—with integrity and empathy at every step.",
     profileCategory : [
         "health-medical-wellness-services",
-        "community-faith-nonprofit-services",
+        "community-organizations",
         "automotive-transport-travel",
     ],
     profileSubCategory : [

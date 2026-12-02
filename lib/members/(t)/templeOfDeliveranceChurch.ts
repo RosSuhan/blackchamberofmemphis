@@ -8,7 +8,7 @@ export const templeOfDeliveranceChurch : MembersListType = {
     profileLogo : "temple-of-deliverance",
     profileDescription : "Temple of Deliverance Church of God in Christ is a vibrant Memphis faith community committed to transformative worship, biblical teaching, and community outreach. Founded in 1975 by Bishop G. E. Patterson, the church continues to serve thousands of worshippers through dynamic services, ministry programs, and initiatives that strengthen faith, family, and community engagement.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

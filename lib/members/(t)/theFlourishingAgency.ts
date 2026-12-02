@@ -8,7 +8,7 @@ export const theFlourishingAgency : MembersListType = {
     profileLogo : "the-flourishing-agency",
     profileDescription : "The Flourishing Agency is a Memphis-rooted nonprofit that empowers emerging entrepreneurs and leaders through faith-based coaching, the G.R.O.W. framework, and partnerships driving community impact.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "training-workshops",
     ],
     profileSubCategory : [
         "business-consultants",

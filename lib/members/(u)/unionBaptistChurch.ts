@@ -8,7 +8,7 @@ export const unionBaptistChurch : MembersListType = {
     profileLogo : "union-missionary-baptist",
     profileDescription : "Union Baptist Church is a Memphis faith community dedicated to worship, biblical teaching, and community fellowship. Through weekly services, ministry programs, and outreach efforts, the church provides a welcoming environment where individuals and families can grow spiritually while building meaningful relationships within the community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

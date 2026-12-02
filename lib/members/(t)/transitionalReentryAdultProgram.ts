@@ -8,7 +8,7 @@ export const transitionalReentryAdultProgram : MembersListType = {
     profileLogo : "transitional-reentry",
     profileDescription : "TrapeVolution (T.R.A.P.) is a Memphis-based nonprofit that supports justice-involved individuals through reentry services including mental health and substance use counseling, career training, job placement, and life skills development.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "community-organizations",
         "health-medical-wellness-services"
     ],
     profileSubCategory : [

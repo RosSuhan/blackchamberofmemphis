@@ -10,7 +10,7 @@ export const theRedwingGroup : MembersListType = {
     profileCategory : [
         "professional-legal-financial-services",
         "marketing-advertising-digital-services",
-        "community-faith-nonprofit-services"
+        "community-organizations",
     ],
     profileSubCategory : [
         "business-consultants",

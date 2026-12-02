@@ -8,7 +8,7 @@ export const youFirstComFoundation : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "You First Community Foundation is a Memphis-based nonprofit empowering women, girls, and justice-impacted youth through menstrual equity, reentry support, mentorship, and career-skills programs.",
     profileCategory: [
-        "community-faith-nonprofit-services"
+        "nonprofit-organizations",
     ],
     profileSubCategory: [
         "nonprofit-organizations",

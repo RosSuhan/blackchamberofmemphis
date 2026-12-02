@@ -8,7 +8,7 @@ export const lordsTabernacleHolinessChurch : MembersListType = {
     profileLogo : "the-lords-tabernacle-holiness-church",
     profileDescription : "Lord’s Tabernacle Holiness Church is a vibrant Christian congregation in Memphis, Tennessee, devoted to worship, biblical teaching, discipleship, and community connection. The church conducts regular worship services, prayer meetings, ministries for all ages, and outreach programs designed to encourage spiritual growth and service.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

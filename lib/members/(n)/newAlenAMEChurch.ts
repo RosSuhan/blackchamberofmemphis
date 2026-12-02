@@ -8,7 +8,7 @@ export const newAlenAMEChurch : MembersListType = {
     profileLogo : "new-allen-chapel",
     profileDescription : "New Allen Chapel AME Church in Memphis is a faith-centered congregation committed to worship, spiritual growth, and serving the local community through the traditions of the African Methodist Episcopal Church.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

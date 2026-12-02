@@ -8,9 +8,7 @@ export const mission360strategies : MembersListType = {
     profileLogo : "mission360-strategies",
     profileDescription : "Mission360 Strategies, based in Germantown, TN, delivers customized strategic planning, resource development, and donor engagement services for nonprofits—driven by equity, innovation, and sustainable growth under the leadership of Tiffany Graham.",
     profileCategory : [
-        "professional-legal-financial-services",
-        "community-faith-nonprofit-services",
-        
+        "professional-legal-financial-services",   
     ],
     profileSubCategory : [
         "business-consultants",

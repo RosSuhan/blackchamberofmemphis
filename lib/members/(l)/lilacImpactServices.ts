@@ -8,7 +8,6 @@ export const lilacImpactServices : MembersListType = {
     profileLogo : "lilac-impact-services",
     profileDescription : "Lilac Impact Services, LLC is a boutique social impact consultancy that manages people, programs, and events for mission-driven leaders. Specializing in strategic community engagement, event facilitation, and  project management,  Lilac supports creating  seamless, purpose-filled experiences. ",
     profileCategory : [
-        "community-faith-nonprofit-services",
         "professional-legal-financial-services"
     ],
     profileSubCategory : [

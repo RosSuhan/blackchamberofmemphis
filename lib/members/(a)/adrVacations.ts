@@ -9,7 +9,6 @@ export const adrVacations : MembersListType = {
     profileDescription : "ADR Vacations is a Memphis-area travel agency offering personalized cruise, resort, and cultural heritage experiences—including immersive Black Heritage Tours designed to honor history through travel.",
     profileCategory : [
         "automotive-transport-travel",
-        "community-faith-nonprofit-services"
     ],
     profileSubCategory : [
         "travel-services",

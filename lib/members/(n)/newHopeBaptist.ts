@@ -8,7 +8,7 @@ export const newHopeBaptist : MembersListType = {
     profileLogo : "new-hope",
     profileDescription : "New Hope Missionary Baptist Church in Memphis’ historic Orange Mound community is a faith-centered congregation committed to helping, healing, and providing hope through worship, biblical teaching, and community-focused ministry.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

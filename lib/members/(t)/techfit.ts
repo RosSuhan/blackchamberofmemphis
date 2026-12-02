@@ -9,7 +9,6 @@ export const techfit : MembersListType = {
     profileDescription : "TechFit TN empowers Memphis seniors through a unique combination of chair-yoga wellness, tech training, and hands-on workshops—helping them age more actively, independently, and connected.",
     profileCategory : [
         "health-medical-wellness-services",
-        "community-faith-nonprofit-services"
     ],
     profileSubCategory : [
         "health-fitness",

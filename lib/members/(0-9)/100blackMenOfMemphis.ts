@@ -8,7 +8,7 @@ export const blackMenOfMemphis : MembersListType = {
     profileLogo : "100blackmen",
     profileDescription : "100 Black Men of Memphis (100BMOM) is a nonprofit mentoring and community-serving organization focused on empowering African American youth through programs in mentoring, education, economic development, and health & wellness.",
     profileCategory : [
-        "community-faith-nonprofit-services"
+        "community-organizations",
     ],
     profileSubCategory : [
         "nonprofit-organizations",

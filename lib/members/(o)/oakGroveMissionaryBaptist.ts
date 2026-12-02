@@ -8,7 +8,7 @@ export const oakGroveMissionaryBaptist : MembersListType = {
     profileLogo : "oak-grove-missionary-baptist",
     profileDescription : "Oak Grove Missionary Baptist Church is a historic Memphis congregation dedicated to helping people grow spiritually through worship, ministry, evangelism, fellowship, and discipleship. The church offers engaging worship services, Bible study opportunities, and ministry programs designed to strengthen faith and build meaningful community connections.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

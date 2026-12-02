@@ -10,7 +10,7 @@ export const thirdEyeView : MembersListType = {
     profileCategory : [
         "health-medical-wellness-services",
         "retail-shopping-specialty-stores",
-        "community-faith-nonprofit-services",
+        "nonprofit-organizations",
     ],
     profileSubCategory : [
         "optometrist",

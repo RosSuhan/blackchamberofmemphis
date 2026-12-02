@@ -8,10 +8,10 @@ export const pursuitOfGodChurch : MembersListType = {
     profileLogo : "pursuit-of-god",
     profileDescription : "The Pursuit of God Transformation Center is a Memphis-based Christian congregation focused on spiritual growth, discipleship, and community transformation. Led by Pastors Ricky and Sheila Floyd, the church offers worship services, leadership development programs, and community outreach initiatives designed to help individuals grow in their relationship with God and make a positive impact in their community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
-        "community-faith-based-services",
+        // "community-faith-based-services",
         "church",
         "descipleship-programs",
     ],

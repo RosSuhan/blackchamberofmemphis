@@ -8,7 +8,7 @@ export const mtNeboBaptistChurch : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Historic Mt. Nebo Missionary Baptist Church is a long-standing Memphis faith community dedicated to worship, spiritual growth, and community outreach. Through meaningful ministries, education, and service, the church continues its mission of “Teaching Love, Showing Love, and Living Love.”",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

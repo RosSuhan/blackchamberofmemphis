@@ -8,7 +8,7 @@ export const progressiveMissionaryBaptist : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Progressive Missionary Baptist Church is a historic Memphis congregation committed to worship, biblical teaching, and community fellowship. With more than a century of ministry, the church offers worship services, Bible study, and outreach programs designed to strengthen faith and bring people together through the message of Jesus Christ.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

@@ -8,7 +8,7 @@ export const greaterPayneChapel : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Greater Payne Chapel AME Church is a historic African Methodist Episcopal congregation in Memphis, Tennessee, dedicated to worship, biblical teaching, and community service. The church offers regular worship services, faith formation ministries, and outreach opportunities that support spiritual growth and strengthen its connection with the local community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

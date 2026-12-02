@@ -8,7 +8,7 @@ export const greaterWhiteStoneMis : MembersListType = {
     profileLogo : "greater-white-stone",
     profileDescription : "Greater Whitestone Ministries is a Christian church in Memphis, Tennessee, devoted to worship, Bible-based teaching, and spiritual growth. The church offers regular worship services, discipleship opportunities, ministries for all ages, and community outreach initiatives grounded in faith and service.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

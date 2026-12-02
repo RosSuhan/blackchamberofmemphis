@@ -8,7 +8,7 @@ export const midSouthEducationBehavior : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Mid-South Education & Behavior Solutions, LLC provides education and behavior support services designed to empower individuals, families, and professionals. The company offers Applied Behavior Analysis (ABA), behavioral and educational consultation, and professional development to promote communication, positive behavior, independence, and meaningful learning.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "community-organizations",
         "health-medical-wellness-services",
 
     ],

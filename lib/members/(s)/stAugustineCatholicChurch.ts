@@ -8,7 +8,7 @@ export const stAugustineCatholicChurch : MembersListType = {
     profileLogo : "st-augustine-catholic",
     profileDescription : "St. Augustine Catholic Church is a Memphis-based Catholic parish committed to worship, spiritual formation, and service to the community. The church offers regular Mass, faith formation programs, and parish ministries that help individuals grow in their relationship with Christ while supporting the spiritual and practical needs of the community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

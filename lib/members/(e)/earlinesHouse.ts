@@ -8,7 +8,7 @@ export const earlinesHouse : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Earline’s House, Inc. is a nonprofit organization supporting individuals and families affected by breast, ovarian, and other cancers through financial assistance, education, advocacy, survivorship support, and community outreach. Through initiatives such as Cancer Can’t Stop Sexy™, the organization promotes empowerment, early-detection awareness, and improved access to resources for underserved communities.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "community-organizations",
         "health-medical-wellness-services",
     ],
     profileSubCategory : [

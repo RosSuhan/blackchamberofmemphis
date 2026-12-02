@@ -8,7 +8,7 @@ export const aBetterChoiceChildcare : MembersListType = {
     profileLogo : "a-better-choice-childcare",
     profileDescription : "A Better Choice Childcare is a licensed early childhood education center in Memphis, Tennessee, providing infant care, toddler care, preschool programs, and before- and after-school services. The center offers a safe, nurturing, and educational environment focused on helping children grow, learn, and prepare for future academic success.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "community-organizations",
     ],
     profileSubCategory : [
         "child-care",

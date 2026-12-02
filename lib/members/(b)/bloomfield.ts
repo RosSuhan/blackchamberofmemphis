@@ -8,7 +8,7 @@ export const bloomfield : MembersListType = {
     profileLogo : "bloomfield-baptist-church",
     profileDescription : "Bloomfield Baptist Church is a faith-centered Christian congregation in Memphis, Tennessee, dedicated to worshiping God, studying Scripture, and serving both members and the local community. The church offers uplifting worship services, Bible teaching, fellowship opportunities, and ministry support for individuals and families of all ages.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

@@ -8,7 +8,7 @@ export const doorOfHope : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Door of Hope is a Memphis-based nonprofit organization working to end homelessness by providing housing and supportive services to vulnerable individuals. Through permanent supportive housing, domestic violence survivor rehousing, street outreach and community-based assistance, the organization helps individuals move toward greater stability, safety and independence.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "community-organizations",
     ],
     profileSubCategory : [
         "nonprofit-organizations",

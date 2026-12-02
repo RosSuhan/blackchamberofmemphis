@@ -8,7 +8,8 @@ export const womenOfPower : MembersListType = {
     profileLogo : "women-of-power",
     profileDescription : "Women of Power TN is a nonprofit organization focused on empowering women through education, mentorship, and community engagement. The organization provides programs and initiatives designed to support personal growth, leadership development, and opportunities for women to thrive in their communities.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "training-workshops",
+        "community-organizations",
     ],
     profileSubCategory : [
         "nonprofit-organizations",

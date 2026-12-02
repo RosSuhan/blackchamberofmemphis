@@ -9,7 +9,6 @@ export const expressWages : MembersListType = {
     profileDescription : "Express Wages is a fintech payroll services company in Memphis offering on-demand earned wage access (EWA), allowing hourly and wage workers to access their earned pay instantly or by the next day.",
     profileCategory : [
         "professional-legal-financial-services",
-        "community-faith-nonprofit-services"
     ],
     profileSubCategory : [
         "employment",

@@ -8,7 +8,7 @@ export const pentecostalTempleChurchOfGod : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Pentecostal Temple Church of God in Christ is a historic Pentecostal congregation in Memphis, Tennessee, dedicated to worship, spiritual growth, and community outreach. The church provides worship services, ministries, and faith-based programs that encourage believers to grow in their relationship with God while serving the surrounding community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

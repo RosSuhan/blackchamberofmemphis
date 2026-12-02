@@ -8,7 +8,7 @@ export const theSoulsvilleFoundation : MembersListType = {
     profileLogo : "soulsville-foundation",
     profileDescription : "Soulsville Foundation is a Memphis-based nonprofit organization that preserves and honors the legacy of Stax Records and the soul music tradition while developing young people for lifelong success. The foundation operates the Stax Museum of American Soul Music, the Stax Music Academy, and The Soulsville Charter School, combining cultural heritage with education, youth development, and community enrichment.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "nonprofit-organizations",
     ],
     profileSubCategory : [
         "nonprofit-organizations",

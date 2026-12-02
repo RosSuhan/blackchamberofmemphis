@@ -8,7 +8,7 @@ export const kScottLearningConsultants : MembersListType = {
     profileLogo : "kscott-learning-consultants",
     profileDescription : "KScott Learning Consultants partners with businesses, corporate learning teams, and course creators to develop strategic learning solutions that improve employee performance and business outcomes. The company specializes in instructional design, eLearning development, learning strategy, and Learning Management System (LMS) implementation and optimization.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "training-workshops",
         "professional-legal-financial-services",
     ],
     profileSubCategory : [

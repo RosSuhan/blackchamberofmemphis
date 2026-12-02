@@ -8,7 +8,7 @@ export const stAndrewAMEChurch : MembersListType = {
     profileLogo : "st-andrew-ame-church",
     profileDescription : "St. Andrew African Methodist Episcopal Church is a historic Memphis congregation dedicated to worship, discipleship, and community transformation. Known for its mission of “Ministering to Memphis—Spirit, Soul, and Body,” the church provides worship services, educational programs, and outreach initiatives that support spiritual growth and community development.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

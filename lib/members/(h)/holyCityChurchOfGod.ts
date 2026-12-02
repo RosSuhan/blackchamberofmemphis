@@ -8,7 +8,7 @@ export const holyCityChurchOfGod : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Holy City Church of God in Christ (COGIC) is a Christian congregation in Memphis, Tennessee, committed to worship, spiritual growth, and community service. The church offers Gospel-centered worship services, biblical teaching, discipleship opportunities, and outreach initiatives designed to support spiritual development and strengthen ties within the local community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

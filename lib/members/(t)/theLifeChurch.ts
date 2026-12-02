@@ -8,7 +8,7 @@ export const theLifeChurch : MembersListType = {
     profileLogo : "the-life-church",
     profileDescription : "The Life Church is a dynamic, multi-campus Christian church headquartered in Memphis, Tennessee. Founded in 1996 by Pastors John and Leslie Siebeling, the church focuses on helping people grow spiritually through engaging worship services, community groups, leadership development, and outreach programs designed to serve individuals, families, and the broader community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

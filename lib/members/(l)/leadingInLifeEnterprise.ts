@@ -9,7 +9,7 @@ export const leadingInLifeEnterprise : MembersListType = {
     profileDescription : "Leading In Life Enterprise™ is a creative leadership consultancy offering trauma-informed coaching, customer service training, emotional intelligence development, and civic education. We help justice-involved individuals, community leaders, and mission-driven professionals grow from the inside out—through identity work, strategy, and experiential learning.",
     profileCategory : [
         "professional-legal-financial-services",
-        "community-faith-nonprofit-services"
+        "training-workshops"
     ],
     profileSubCategory : [
         "business-consultants",

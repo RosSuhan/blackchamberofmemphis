@@ -8,7 +8,7 @@ export const theCollectiveBluePrint : MembersListType = {
     profileLogo : "thecollectiveblueprint",
     profileDescription : "The Collective Blueprint is a nonprofit organization in Memphis, Tennessee, focused on increasing socioeconomic mobility for young adults by building pathways to thriving careers. The organization offers career readiness training, coaching, internships, employment support, and advocacy to help young people overcome barriers, secure in-demand jobs, and contribute to lasting community impact.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "community-organizations",
         "professional-legal-financial-services",
     ],
     profileSubCategory : [

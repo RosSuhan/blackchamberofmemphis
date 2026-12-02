@@ -8,7 +8,7 @@ export const springdaleBaptistChurch : MembersListType = {
     profileLogo : "springdale-baptist-church",
     profileDescription : "Springdale Baptist Church is a Memphis-based congregation dedicated to worship, discipleship, and community engagement. The church offers worship services, Bible study, and fellowship opportunities designed to help individuals grow in their relationship with Jesus Christ while serving the surrounding community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

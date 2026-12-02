@@ -8,7 +8,7 @@ export const eliteEliseAcademy : MembersListType = {
     profileLogo : "elite-elise-academy",
     profileDescription : "Elite Elise Academy is a private school offering hybrid and virtual education for kindergarten through fifth-grade students. The academy provides flexible learning solutions designed to support academic achievement in a personalized educational environment.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "child-education",
     ],
     profileSubCategory : [
         'schools',

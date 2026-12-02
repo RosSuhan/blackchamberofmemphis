@@ -9,7 +9,7 @@ export const abrFirm : MembersListType = {
     profileDescription : "ABR FIRM is a Memphis-based consulting agency offering leadership development, team coaching, and brand strategy to nonprofits, small businesses, and ministries—fueling growth through customized, capacity-building partnerships.",
     profileCategory : [
         "professional-legal-financial-services",
-        "community-faith-nonprofit-services",
+        "training-workshops",
         "marketing-advertising-digital-services"
     ],
     profileSubCategory : [

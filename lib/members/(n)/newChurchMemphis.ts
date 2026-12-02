@@ -8,7 +8,7 @@ export const newChurchMemphis : MembersListType = {
     profileLogo : "new-church-memphis",
     profileDescription : "New Church Memphis is a welcoming Christian congregation dedicated to helping people grow in faith, build meaningful relationships, and experience spiritual renewal through worship, biblical teaching, and community connection.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

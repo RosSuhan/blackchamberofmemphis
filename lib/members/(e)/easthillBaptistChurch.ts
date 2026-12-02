@@ -8,10 +8,10 @@ export const easthillBaptistChurch : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Easthill Baptist Church is a Baptist congregation located in Memphis, Tennessee, providing worship services, biblical teaching, and faith-centered fellowship for individuals and families in the community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
-        "community-faith-based-services",
+        // "community-faith-based-services",
         "church",
         "descipleship-programs",
     ],

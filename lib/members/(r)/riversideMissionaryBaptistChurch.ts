@@ -8,7 +8,7 @@ export const riversideMissionaryBaptistChurch : MembersListType = {
     profileLogo : "riverside-missionary-baptist-church",
     profileDescription : "Riverside Missionary Baptist Church is a historic Memphis congregation dedicated to worship, spiritual growth, and community outreach. Through engaging worship services, ministry programs, and community initiatives, the church seeks to help individuals deepen their faith and actively serve their community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

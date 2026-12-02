@@ -8,7 +8,7 @@ export const harmonyChurchOfBartlett : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Harmony Church of Bartlett is a Christian congregation in Bartlett, Tennessee, dedicated to worship, biblical teaching, and nurturing faith in a community-focused environment. The church offers meaningful worship services, engaging Bible study opportunities, ministries for all ages, and outreach activities that help strengthen spiritual growth and fellowship.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

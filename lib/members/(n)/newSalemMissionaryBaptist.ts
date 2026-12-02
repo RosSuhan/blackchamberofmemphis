@@ -8,7 +8,7 @@ export const newSalemMissionaryBaptist : MembersListType = {
     profileLogo : "new-salem-baptist",
     profileDescription : "New Salem Baptist Church of Memphis is a historic and dynamic congregation dedicated to worship, discipleship, and community outreach, serving the Memphis community through faith-centered ministries and spiritual leadership.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

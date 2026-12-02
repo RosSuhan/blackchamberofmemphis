@@ -8,7 +8,7 @@ export const bartlettChurchOfChrist : MembersListType = {
     profileLogo : "bartlett-woods",
     profileDescription : "Bartlett Church of Christ is a faith-based community congregation in Bartlett, Tennessee, dedicated to worship, spiritual growth, and service. Anchored in the teachings of Christ, the church offers weekly worship services, Bible study, discipleship programs, and ministry opportunities designed to deepen faith, strengthen fellowship, and serve the local community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

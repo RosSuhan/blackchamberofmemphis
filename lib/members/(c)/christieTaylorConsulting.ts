@@ -9,7 +9,6 @@ export const christieTaylorConsulting : MembersListType = {
     profileDescription : "Christie Taylor Consulting is a Black woman-owned strategic communications agency specializing in communication assessments, media training, and creative storytelling strategy—serving professionals, organizations, and emerging creatives across industries.",
     profileCategory : [
         "professional-legal-financial-services",
-        "community-faith-nonprofit-services"
     ],
     profileSubCategory : [
         "business-consultants",

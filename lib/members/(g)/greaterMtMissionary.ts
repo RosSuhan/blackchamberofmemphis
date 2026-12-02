@@ -8,7 +8,7 @@ export const greaterMtMissionary : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Greater Mount Moriah Baptist Church is a faith-centered Christian congregation in Memphis, Tennessee, committed to Bible-centered worship, spiritual growth, and community service. The church offers worship services, Bible teaching, ministries for all ages, and outreach efforts designed to nurture faith and support the local community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

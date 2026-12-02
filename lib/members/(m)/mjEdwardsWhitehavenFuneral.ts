@@ -8,7 +8,7 @@ export const mjEdwardsWhitehavenFuneral : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "M. J. Edwards – Whitehaven Funeral Chapel offers compassionate funeral, memorial, burial, and cremation planning services in Memphis, helping families honor loved ones with meaningful tributes and personalized care.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "cemeteries",

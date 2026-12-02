@@ -8,7 +8,7 @@ export const graceBaptistChurch : MembersListType = {
     profileLogo : "grace-missionary-baptist-church",
     profileDescription : "Grace Missionary Baptist Church is a Christian congregation in Memphis, Tennessee, devoted to faith-centered worship, biblical teaching, and community fellowship. The church offers worship services, Bible study, discipleship programs, and ministries designed to support spiritual growth, connection, and service within the community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

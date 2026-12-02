@@ -8,7 +8,7 @@ export const smartCremation : MembersListType = {
     profileLogo : "smart-cremation",
     profileDescription : "Smart Cremation Memphis is a compassionate cremation service provider in Memphis offering affordable, direct cremation plans and pre-planning options with supportive guidance for families during end-of-life decisions.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "funeral-memorial-services",
         "professional-legal-financial-services"
     ],
     profileSubCategory : [

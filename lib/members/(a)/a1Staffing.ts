@@ -9,7 +9,6 @@ export const aOneStaffing : MembersListType = {
     profileDescription : "A‑One Staffing, LLC is a female minority–owned staffing and recruiting agency based in Memphis, specializing in temporary, temp‑to‑perm, and permanent placements across industrial, administrative, technical, and healthcare roles.",
     profileCategory : [
         "professional-legal-financial-services",
-        "community-faith-nonprofit-services"
     ],
     profileSubCategory : [
         "employment",

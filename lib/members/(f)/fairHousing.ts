@@ -8,7 +8,7 @@ export const fairHousing : MembersListType = {
     profileLogo : "fair-housing-council-of-metropolitan-memphis",
     profileDescription : "The Fair Housing Council of Metropolitan Memphis (FHCMM) is a nonprofit fighting housing discrimination through education, enforcement, advocacy, and outreach. They support communities with training, fair housing testing, research, and resources for inclusive and equitable living.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "community-organizations",
         "professional-legal-financial-services"
     ],
     profileSubCategory : [

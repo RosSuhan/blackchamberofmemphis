@@ -8,7 +8,7 @@ export const midSouthLatinoChamber : MembersListType = {
     profileLogo : "midsouthlatinochamber",
     profileDescription : "The Mid-South Latino Chamber of Commerce (MLCC) is a membership-driven nonprofit advocating for Latino businesses through networking, education, advocacy, and community connection in the Mid-South. It fosters inclusion, visibility, and economic growth across diverse sectors.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "nonprofit-organizations",
         "professional-legal-financial-services",
         "events-weddings"
     ],

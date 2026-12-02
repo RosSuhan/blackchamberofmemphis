@@ -8,7 +8,7 @@ export const greaterNewLibertyChurch : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Greater New Liberty Missionary Baptist Church is a faith-centered Christian congregation in Memphis, Tennessee, focused on worship, spiritual growth, discipleship, and community impact. The church offers Sunday worship services, Bible study, ministry opportunities, and fellowship experiences designed to strengthen faith, build disciples, and serve the community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

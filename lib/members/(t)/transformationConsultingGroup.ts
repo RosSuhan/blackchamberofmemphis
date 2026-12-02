@@ -9,7 +9,7 @@ export const transformationConsultingGroup : MembersListType = {
     profileDescription : "Transformation Consulting Group LLC is a Memphis consulting firm offering coaching, leadership, and organizational development services—helping individuals and businesses achieve clarity, growth, and lasting transformation.",
     profileCategory : [
         "professional-legal-financial-services",
-        "community-faith-nonprofit-services"
+        "training-workshops",
     ],
     profileSubCategory : [
         "business-consultants",

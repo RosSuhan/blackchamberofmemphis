@@ -8,7 +8,7 @@ export const cherrylPigues : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Cherryl Pigues Crite & Company hosts community-driven programs and symposiums in Memphis under oneSistaGirlCan, empowering women to heal, connect, and drive transformative change through lived experience and collective action.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "community-organizations",
         "professional-legal-financial-services"
     ],
     profileSubCategory : [

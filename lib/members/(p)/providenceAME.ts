@@ -8,7 +8,7 @@ export const providenceAME : MembersListType = {
     profileLogo : "Black-chamber-of-Memphis",
     profileDescription : "Providence Growth is a development-focused organization that shares resources, insights, and guidance designed to support personal growth, entrepreneurship, and leadership development. Through its online platform and community engagement, Providence Growth encourages individuals to build stronger skills, expand their mindset, and pursue professional and personal success.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

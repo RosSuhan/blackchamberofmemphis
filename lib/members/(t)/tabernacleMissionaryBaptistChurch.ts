@@ -8,7 +8,7 @@ export const tabernacleMissionaryBaptistChurch : MembersListType = {
     profileLogo : "tabernacle-missionary-baptist-church",
     profileDescription : "Tabernacle Missionary Baptist Church is a historic Memphis congregation serving the community through worship, spiritual education, youth programs, and community outreach. With roots dating back to 1882, the church provides a welcoming space where individuals and families can grow in faith, build meaningful relationships, and participate in service that strengthens the Memphis community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

@@ -8,7 +8,7 @@ export const ivyLanePreKAcademy : MembersListType = {
     profileLogo : "ivy-lane-pre-k-academy",
     profileDescription : "Ivy Lane Pre-K Academy provides online preschool education designed to help children ages 3–5 build the academic, social-emotional, cognitive, physical, and language skills needed for kindergarten. Its flexible program combines on-demand preschool classes, interactive activities, live virtual classes, assessments, and educational resources for families and childcare centers.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "child-education",
     ],
     profileSubCategory : [
         "schools",

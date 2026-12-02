@@ -8,7 +8,7 @@ export const tabernacleOfPraise : MembersListType = {
     profileLogo : "tabernacle-of-praise",
     profileDescription : "Tabernacle of Praise Missionary Baptist Church is a welcoming faith community in Memphis dedicated to spiritual growth, worship, and service. Founded in 2003 under the leadership of Pastor Derrick D. Davis, the church provides engaging worship services, biblical teaching, youth programs, and outreach ministries that help individuals and families deepen their faith and serve their community.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "faith-organizations",
     ],
     profileSubCategory : [
         "community-faith-based-services",

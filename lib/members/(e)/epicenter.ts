@@ -8,7 +8,7 @@ export const epicenter : MembersListType = {
     profileLogo : "epicenter",
     profileDescription : "Epicenter Memphis is the nonprofit innovation hub fueling entrepreneurship in the Delta. It offers founders programs, capital readiness, networking, and resources in medtech, logistics, and more—helping launch and scale innovation businesses in Greater Memphis.",
     profileCategory : [
-        "community-faith-nonprofit-services",
+        "community-organizations",
         "professional-legal-financial-services",
     ],
     profileSubCategory : [

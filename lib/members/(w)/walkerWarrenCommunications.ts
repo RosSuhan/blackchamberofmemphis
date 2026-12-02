@@ -8,7 +8,7 @@ export const walkerWarrenCommunications : MembersListType = {
     profileLogo : "walker-warren-communications",
     profileDescription : "WW911 provides 911 dispatch, GIS & emergency communications services for Wichita and Wilbarger counties in Texas, ensuring swift, coordinated responses.",
     profileCategory: [
-        "community-faith-nonprofit-services",
+        'training-workshops'
     ],
     profileSubCategory: [
         "emergency-services",
