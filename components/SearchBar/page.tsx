@@ -28,6 +28,7 @@ export default function SearchBar({handleSubmit, searchValue, placeholder, setSe
             <button 
                 type="submit"
                 className={style.searchButton}
+                aria-label='Search'
             >
                 <SearchIcon/> 
                 <span
