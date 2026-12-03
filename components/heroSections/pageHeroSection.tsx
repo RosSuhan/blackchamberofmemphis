@@ -104,11 +104,11 @@ export default function PageHeroSection({
                 </h1>
 
                 {subHeading && (
-                    <h2
+                    <p
                         className='globalThirdHeading'
                     >
                         {subHeading}
-                    </h2>
+                    </p>
                 )}
 
                 {heroParagraph && (

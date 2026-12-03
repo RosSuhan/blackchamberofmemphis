@@ -20,11 +20,11 @@ export const metadata: Metadata = {
     'Memphis business community',
     'economic development Memphis',
   ],
-  alternates: { canonical: 'https://blackchamberofmemphis.org/contact-us' },
+  alternates: { canonical: 'https://blackchamberofmemphis.org' },
   openGraph: {
     title: 'Empowering Local Businesses in Greater Memphis',
     description: 'Advocacy. Networking. Growth. The Black Chamber of Memphis is building lasting economic opportunity across Greater Memphis. Join the movement.',
-    url: 'https://blackchamberofmemphis.org/contact-us',
+    url: 'https://blackchamberofmemphis.org',
     siteName: 'Black Chamber of Memphis',
     images: [
       {
@@ -67,52 +67,56 @@ export default function Home() {
     <>
       <Header/>
 
-      <PageHeroSection
-        mainHeading = "Grow your business beyond visibility"
-        subHeading = "Join a powerful network of Black-owned businesses, explore trusted local services, and stay connected with events that move Memphis forward."
-        searchbar = {true}
-        ctaButtons = {heroCTAbuttons}
-        placeholder = {"Search for services, businesses or keywords..."}
-        stateButtons={[]}
-      />
+      <main id="main-content">
 
-      <TwoColumnTextImage
-        rowDirection = {true}
-        imageLink = {"/assets/bcom-new-website-image.webp"}
-        imageAlt=""
-        imageWidth={1000}
-        imageHeight={704}
-        blockHeading = {"Your Next Step Starts Here"}
-        blockText = {"Whether you're launching a new venture, growing an established business, or simply looking to connect with the right people — the Black Chamber of Memphis has the resources, network, and programmes to support you every step of the way. We bring together Memphis business owners, community leaders, and industry partners to create real opportunities for growth and collaboration. From membership benefits and business listings to events and dedicated support programmes, everything we offer is designed with your success in mind. Take your next step today and discover what becoming part of the Black Chamber of Memphis community can do for your business."}
-        ctaLink=""
-        buttonText = {"Learn More"}
-        columnBackgroundColor = {'var(--white)'}
-      />
+        <PageHeroSection
+          mainHeading = "Grow your business beyond visibility"
+          subHeading = "Join a powerful network of Black-owned businesses, explore trusted local services, and stay connected with events that move Memphis forward."
+          searchbar = {true}
+          ctaButtons = {heroCTAbuttons}
+          placeholder = {"Search for services, businesses or keywords..."}
+          stateButtons={[]}
+        />
 
-      <TwoColumnTextImage
-        rowDirection = {false}
-        imageLink = {"/assets/members-of-bcom-3.webp"}
-        imageAlt = ""
-        imageWidth={2048}
-        imageHeight={1365}
-        blockHeading = {"Why Join The Chamber?"}
-        blockText = {'Membership with the Black Chamber of Memphis connects you with a powerful network of business leaders, decision-makers, and community partners who open doors to new clients, referrals, and exclusive opportunities. Elevate your brand presence, build trust, and align with a respected organisation that reinforces your credibility across Greater Memphis. From educational content and member-only resources to events and collaborations, you gain the practical tools and meaningful connections needed to grow at every stage of your business journey.'} 
-        ctaLink = {"/membership"}
-        buttonText = {"Membership"}
-        columnBackgroundColor = {'var(--white)'}
-      />
+        <TwoColumnTextImage
+          rowDirection = {true}
+          imageLink = {"/assets/bcom-new-website-image.webp"}
+          imageAlt=""
+          imageWidth={1000}
+          imageHeight={704}
+          blockHeading = {"Your Next Step Starts Here"}
+          blockText = {"Whether you're launching a new venture, growing an established business, or simply looking to connect with the right people — the Black Chamber of Memphis has the resources, network, and programmes to support you every step of the way. We bring together Memphis business owners, community leaders, and industry partners to create real opportunities for growth and collaboration. From membership benefits and business listings to events and dedicated support programmes, everything we offer is designed with your success in mind. Take your next step today and discover what becoming part of the Black Chamber of Memphis community can do for your business."}
+          ctaLink=""
+          buttonText = {"Learn More"}
+          columnBackgroundColor = {'var(--white)'}
+        />
 
-      <HomePageCategorySection/>
+        <TwoColumnTextImage
+          rowDirection = {false}
+          imageLink = {"/assets/members-of-bcom-3.webp"}
+          imageAlt = ""
+          imageWidth={2048}
+          imageHeight={1365}
+          blockHeading = {"Why Join The Chamber?"}
+          blockText = {'Membership with the Black Chamber of Memphis connects you with a powerful network of business leaders, decision-makers, and community partners who open doors to new clients, referrals, and exclusive opportunities. Elevate your brand presence, build trust, and align with a respected organisation that reinforces your credibility across Greater Memphis. From educational content and member-only resources to events and collaborations, you gain the practical tools and meaningful connections needed to grow at every stage of your business journey.'} 
+          ctaLink = {"/membership"}
+          buttonText = {"Membership"}
+          columnBackgroundColor = {'var(--white)'}
+        />
 
-      <OneCtaButtonRow
-        sectionBackground = {"var(--darkGrey)"}
-        textColor="var(--white)"
-        ctaText="List your business for free and get discovered by the Memphis community."
-        ctaButton="Add Your Business"
-        ctaLink="/get-listed"
-      />
+        <HomePageCategorySection/>
 
-      <PartnerLogoSection/>
+        <OneCtaButtonRow
+          sectionBackground = {"var(--darkGrey)"}
+          textColor="var(--white)"
+          ctaText="List your business for free and get discovered by the Memphis community."
+          ctaButton="Add Your Business"
+          ctaLink="/get-listed"
+        />
+
+        <PartnerLogoSection/>
+
+      </main>
 
       <Footer/>
     </>

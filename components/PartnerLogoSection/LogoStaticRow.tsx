@@ -11,7 +11,7 @@ export default function LogoStaticRow({partners, label}: LogoStaticRowProp){
         <div
             className={style.logoStaticRow}
             role='region'
-            aria-lable={label}
+            aria-label={label}
             tabIndex={0}
         >
             {partners.map(({logo, alt, logoWidth, logoHeight}, z) => (
