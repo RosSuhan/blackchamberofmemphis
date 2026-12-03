@@ -10,7 +10,6 @@ export default function HeaderCTAbtn({
     return(
         <a
             href="https://theblackbusinessassociationofmemphis.growthzoneapp.com/ap/Membership/Application/EPKm4Grw"
-            aria-label="Join the Black Chamber of Memphis as a member"
             className = {headerCTAclassName}
         >
             Join BCoM

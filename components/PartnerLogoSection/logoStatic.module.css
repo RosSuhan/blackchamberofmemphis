@@ -3,14 +3,21 @@
     display: flex;
     align-items: center;
     justify-content: space-evenly;
-    overflow-x: scroll;
+    overflow-x: auto;
     gap: 2rem;
+    scrollbar-width: thin;
 }
 
 .partnersLogo {
     height: 120px;
     max-width: 200px;
     object-fit: contain;
+    flex-shrink: 0;
+}
+
+.logoStaticRow:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
 }
 
 @media (min-width:800px) {

@@ -1,53 +1,85 @@
-.slider{
+.slider {
     width: 90%;
-    overflow: hidden;
     position: relative;
 }
 
-.sliderTrack{
-    display: flex;
-    align-items: center;
-    gap: 4rem;
-
-    width: max-content;
-
-    animation: scroll 35s linear infinite;
-    /* background-color: blue; */
+.pauseButton {
+    display: block;
+    margin: 0 0 1rem auto;
+    padding: .4rem .8rem;
+    cursor: pointer;
 }
 
-.slider:hover .sliderTrack{
+.pauseButton:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+.sliderViewport {
+    width: 100%;
+    overflow: hidden;
+}
+
+.sliderTrack {
+    display: flex;
+    width: max-content;
+    animation: scroll 35s linear infinite;
+}
+
+.sliderTrack.paused {
     animation-play-state: paused;
 }
 
-.logoWrapper{
+.logoSet {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    padding-right: 4rem;
+    flex-shrink: 0;
+}
+
+.logoWrapper {
     display: flex;
     align-items: center;
     justify-content: center;
-
     flex-shrink: 0;
-    /* background-color: green; */
 }
 
-.partnersLogo{
+.partnersLogo {
     height: 100px;
-    /* max-height: 200px; */
-
     max-width: 200px;
     object-fit: contain;
-    /* opacity: 0.75; */
-    transition: opacity 0.3s ease;
 }
 
-.partnersLogo:hover{
-    opacity: 1;
-}
-
-@keyframes scroll{
-    from{
+@keyframes scroll {
+    from {
         transform: translateX(0);
     }
 
-    to{
+    to {
         transform: translateX(-50%);
+    }
+}
+
+/* Respect visitors who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .sliderViewport {
+        overflow: visible;
+    }
+
+    .sliderTrack {
+        width: 100%;
+        animation: none;
+        flex-wrap: wrap;
+    }
+
+    .logoSet {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logoSet[aria-hidden="true"] {
+        display: none;
     }
 }

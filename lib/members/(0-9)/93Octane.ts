@@ -12,7 +12,6 @@ export const ninetyThreeOctane : MembersListType = {
         "construction-home-improvement-trade-services",
         "marketing-advertising-digital-services",
         "automotive-transport-travel",
-        "community-faith-nonprofit-services"
     ],
     profileSubCategory : [
         "business-consultants",

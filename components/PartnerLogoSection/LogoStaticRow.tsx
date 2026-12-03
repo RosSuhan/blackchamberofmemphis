@@ -1,14 +1,18 @@
 import Image from 'next/image'
 import style from './logoStatic.module.css'
 
-type LogoSliderRowProp = {
+type LogoStaticRowProp = {
     partners : {logo : string, alt : string, logoWidth: number, logoHeight : number}[]
+    label:string
 }
 
-export default function LogoStaticRow({partners}: LogoSliderRowProp){
+export default function LogoStaticRow({partners, label}: LogoStaticRowProp){
     return (
         <div
             className={style.logoStaticRow}
+            role='region'
+            aria-lable={label}
+            tabIndex={0}
         >
             {partners.map(({logo, alt, logoWidth, logoHeight}, z) => (
                 <Image

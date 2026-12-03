@@ -201,6 +201,7 @@ export default function PartnerLogoSection(){
 
             <LogoStaticRow
                 partners={strategicPartners}
+                label='Strategic Partners'
             />
 
             <h3
@@ -212,7 +213,7 @@ export default function PartnerLogoSection(){
 
             <LogoScrollRow
                 partners={corporatePartners}
-                
+                label='Corporate Partnerst'
             />
 
             <h3

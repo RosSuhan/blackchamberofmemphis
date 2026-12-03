@@ -1,15 +1,19 @@
 .logoSliderRow {
     width: 90%;
-    /* background: #eeeeee; */
     display: flex;
-    overflow-x: scroll;
+    overflow-x: auto;
     gap: 4rem;
-    /* border: solid 1px var(--grey); */
-    /* padding: 0 .5rem; */
+    scrollbar-width: thin;
 }
 
 .partnersLogo {
     object-fit: contain;
     height: 100px;
     max-width: 200px;
+    flex-shrink: 0;
+}
+
+.logoSliderRow:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
 }
