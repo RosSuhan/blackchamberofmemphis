@@ -46,11 +46,11 @@ export default function CATsingleBlock({
             <div
                 className={style.catName}
             >
-                <h3
+                <h2
                     className='globalThirdHeading'
                 >
                     {featureName}
-                </h3>
+                </h2>
             </div>
 
             {featureDate ?

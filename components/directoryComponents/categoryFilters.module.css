@@ -30,5 +30,13 @@
 }
 
 .categoryRadio {
-    display: none; 
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px; 
+}
+
+.categoryRadio:focus-visible + label{
+    outline: 2px solid var(--darkGold);
+    outline-offset: 4px;
 }

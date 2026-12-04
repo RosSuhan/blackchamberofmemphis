@@ -73,13 +73,14 @@ export default function CategoryFilter({filterTerm, setFilterTerm} : CategoryFil
         >
             <form
                 className={style.categoryFilterForm}
+                tabIndex={0}
+                aria-label='Filter business by category'
             >
                 {mainFilters.map(({name, termName}, index) => (
                     <div
                         className={style.categoryButton}
-                        key={index}
+                        key={termName}
                     >
-                        <label htmlFor={termName}>{name}</label>
                         <input 
                             type="radio" 
                             name="category" 
@@ -89,6 +90,7 @@ export default function CategoryFilter({filterTerm, setFilterTerm} : CategoryFil
                             checked={filterTerm === termName}
                             className={style.categoryRadio}
                         />
+                        <label htmlFor={termName}>{name}</label>
                     </div>
                 ))}
             </form>
