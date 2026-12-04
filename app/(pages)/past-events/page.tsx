@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 
 export default function PastEventsPage(){
     return(
-        <main>
+        <main id="all-past-events-page">
             <PageHeroSection
                 mainHeading='Past Events'
                 subHeading=''

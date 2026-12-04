@@ -24,13 +24,15 @@ export default function Confirmed(){
     return(
         <>
             <Header/>
-            <ConfirmationSection
-                pageHeading = {'Your Business Has Been Submitted'}
-                pageSecondHeading = {'What Happens Next'}
-                pageText = {`
-                    <p>Our team will review your listing.<br/>You will receive confirmation once it's live</p>`}
-                ctaButtons={ctaButtons}
-            />
+            <main id="get-listed-confirmation-page">
+                <ConfirmationSection
+                    pageHeading = {'Your Business Has Been Submitted'}
+                    pageSecondHeading = {'What Happens Next'}
+                    pageText = {`
+                        <p>Our team will review your listing.<br/>You will receive confirmation once it's live</p>`}
+                    ctaButtons={ctaButtons}
+                />
+            </main>
             <Footer/>
         </>
     )

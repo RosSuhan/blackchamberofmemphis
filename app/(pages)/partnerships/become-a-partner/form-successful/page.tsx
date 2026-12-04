@@ -20,7 +20,7 @@ export default function FormSuccess(){
     ]
 
     return(
-        <main>
+        <main id='become-a-partner-confirmation-page'>
             <ConfirmationSection
                 pageHeading = {"You're All Set!"}
                 pageSecondHeading = {'Thank you for reaching out to the Black Chamber of Memphis.'}

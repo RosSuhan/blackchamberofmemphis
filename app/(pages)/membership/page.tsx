@@ -60,22 +60,24 @@ export default function Membership(){
     return(
         <>
             <Header/>
-            <PageHeroSection
-                mainHeading = {'The Front Door to Opportunity'}
-                subHeading = {'From visibility and connections to procurement opportunities and leadership access—our membership is designed to help Memphis businesses thrive at every stage.'}
-                searchbar = {false}
-                ctaButtons = {heroCtaBtn}
-                placeholder = {''}
-                initialSearchTerm = {''}
-                eventDate = {''}
-                eventTime = {''}
-                eventAddress = {''}
-                stateButtons={[]}
-            />
+            <main id="membership-benefits-and-price-tier-page">
+                <PageHeroSection
+                    mainHeading = {'The Front Door to Opportunity'}
+                    subHeading = {'From visibility and connections to procurement opportunities and leadership access—our membership is designed to help Memphis businesses thrive at every stage.'}
+                    searchbar = {false}
+                    ctaButtons = {heroCtaBtn}
+                    placeholder = {''}
+                    initialSearchTerm = {''}
+                    eventDate = {''}
+                    eventTime = {''}
+                    eventAddress = {''}
+                    stateButtons={[]}
+                />
 
-            <NewMemberIntro/>
+                <NewMemberIntro/>
 
-            <MembershipTiers/>
+                <MembershipTiers/>
+            </main>
             <Footer/>
         </>
     )

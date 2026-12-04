@@ -7,7 +7,9 @@ import QuoteHighlightBlock from "@/components/WordImageBlocks/QuoteHighlightBloc
 
 export default function BoominPartnershipBlog(){
     return(
-        <main>
+        <main
+            id="boomin-partnership-blog"
+        >
             <PageHeroSection
                 mainHeading ={'Memphis Small Businesses Have a Clearer Path To Capital - And The Training To Use It'} 
                 subHeading = {'The Black Chamber of Memphis and Boomin University Launch Partnership to Connect Mid-South Entrepreneurs with 0% Interest Loans, Expert-Led Workshops, and a Regional Network Built for Growth'} 

@@ -36,6 +36,7 @@ export default function BusinessDirectory(){
     return(
         <main
             style={{width:"100%", display:"flex", flexDirection:"column", alignItems:"center"}}
+            id="business-directory-page"
         >
             <Suspense fallback={<div>Loading directory...</div>}>
                 <NewDirectory/>

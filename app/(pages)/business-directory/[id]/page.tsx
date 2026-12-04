@@ -56,7 +56,9 @@ export default async function NewMemberPage({ params }: Props){
     }
 
     return (
-        <main>
+        <main
+            id={`${selectedMember?.businessName}-directory-page`}
+        >
             <MemberPageHero
                 profileLogo = {selectedMember?.profileLogo}
                 businessName = {selectedMember?.businessName}

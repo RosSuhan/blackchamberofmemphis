@@ -86,6 +86,7 @@ export default async function ResourceBlogPage(
     return(
         <main
             className={style.resourceBlogPage}
+            id={`${selectedBlog.blogTitle}-article-page`}
         >
             <PageHeroSection
                 eventHost = {''}

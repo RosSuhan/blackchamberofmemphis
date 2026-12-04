@@ -5,7 +5,7 @@ import OneColumn from "@/components/WordImageBlocks/OneColumn";
 
 export default function getFoundLocalSEOandAIsearch(){
     return(
-        <main>
+        <main id="get-found-locally-events-blog">
             <PageHeroSection
                 eventHost=""
                 mainHeading="Get Found: Local SEO and AI Search for Memphis Businesses"

@@ -63,6 +63,7 @@ export default async function BlackLedger({ params }: Props){
 
     return (
         <main
+            id={`${selectedHonoree?.businessTitle}-blog-page`}
             style={{paddingTop:"2rem"}}
         >
             <BlHero

@@ -48,6 +48,7 @@ export default function MLK(){
     return(
         <main
             style={{padding:"2rem 0 0 0"}}
+            id="mlk-ledger-blog"
         >
             {/* <MLKHero/> */}
             <PageHeroSection

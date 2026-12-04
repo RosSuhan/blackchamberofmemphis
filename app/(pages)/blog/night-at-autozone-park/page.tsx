@@ -144,7 +144,9 @@ export default function nightAutozonePark(){
         }
     ]
     return(
-        <main>
+        <main
+            id="night-at-autozone-park-blog"
+        >
             <PageHeroSection
                 eventHost = {''}
                 mainHeading = {"Family, Friends & Community: BCoM Celebrates Juneteenth at AutoZone Park"}

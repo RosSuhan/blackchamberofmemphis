@@ -36,6 +36,7 @@ export default function Events(){
     return(
         <main
             style={{width:"100%", display:"flex", flexDirection:"column", alignItems:"center"}}
+            id={`events-page`}
         >
             <PageHeroSection
                 mainHeading = "Find events that move your business forward"

@@ -45,6 +45,7 @@ export default function NationalBlackBusMonthGumble(){
     return(
         <main
             style={{padding:"2rem 0 0 0"}}
+            id="national-black-bus-month-blog"
         >
             <PageHeroSection
                 eventHost=""

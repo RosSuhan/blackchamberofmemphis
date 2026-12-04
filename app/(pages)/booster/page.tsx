@@ -13,6 +13,7 @@ export default function Booster(){
             <Header/>
             <main
                 style={{background:"#2f2e33"}}
+                id="booster-test"
             >
                 <BusBoosterHero/>
 

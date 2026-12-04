@@ -4,7 +4,7 @@ import BecomePartnerForm from "./becomePartnerForm";
 
 export default function BecomePartner(){
     return(
-        <main>
+        <main id="become-a-partner-page">
             <PageHeroSection
                 mainHeading = {'Start the Conversation'}
                 subHeading = {"Tell us about your organisation and how you'd like to work with us. We'll be in touch."}

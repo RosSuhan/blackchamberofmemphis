@@ -8,7 +8,7 @@ import SympThreeImageRow from "@/components/symposiumComps/threeBlockRow/SympThr
 
 export default function Symposium2026(){
     return(
-        <main>
+        <main id="symposium-2026-main-page">
             <Symposium2026Hero/>
 
             <Symp26ThankYouSection/>

@@ -118,7 +118,9 @@ export default function ResourcesPage({
     })
 
     return(
-        <main>
+        <main
+            id="resources-main-page"
+        >
             <PageHeroSection
                 mainHeading={"Insights, Stories & Community Impact"}
                 subHeading={"Explore resources to grow your business, discover community stories, and stay connected with what’s happening across Memphis."}

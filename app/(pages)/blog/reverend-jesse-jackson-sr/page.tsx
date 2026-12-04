@@ -12,6 +12,7 @@ export default function ReverendJesseJackson(){
     return(
         <main
             className={style.reverendJessePage}
+            id='reverend-jesse-jackson-blog'
         >
             <section
                 className={style.reverendPageHero}

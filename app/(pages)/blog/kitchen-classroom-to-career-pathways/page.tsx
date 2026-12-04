@@ -5,7 +5,9 @@ import style from './kitchenCareerPath.module.css'
 
 export default function KitchenCareerPathways(){
     return(
-        <main>
+        <main
+            id="kitchen-career-pathways-blog"
+        >
 
             {/* <PageHeroSection/> */}
 

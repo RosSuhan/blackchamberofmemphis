@@ -17,6 +17,7 @@ export default async function NewsLettersPage({params} : NewsLettersPageProp){
     return(
         <main
             className={style.resourceBlogPage}
+            id={`${selectedNewsLetter.name}-news-letter-page`}
         >
             <PageHeroSection
                 eventHost={''}

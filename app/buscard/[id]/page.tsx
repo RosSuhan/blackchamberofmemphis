@@ -58,6 +58,7 @@ export default async function BusinessCardPage({
     return(
         <main
             style={{width:"100dvw", display:'flex', flexDirection:"column", alignItems:"center"}}
+            id={`${selectedTeamMember?.first_name}-business-card`}
         >
             <BcPopup
                 storageKey={`${selectedTeamMember?.first_name}`}

@@ -5,6 +5,7 @@ export default function NMO(){
     return (
         <main
             className={style.newMemberOrientationPage}
+            id='new-member-orientation'
         >
             <section
                 className={style.newMemberHero}

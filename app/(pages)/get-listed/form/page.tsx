@@ -9,7 +9,10 @@ export default function GetListedForm(){
     return(
         <>
             <Header/>
-            <main style={{width:"100%", display:"flex", flexDirection:"column", alignItems:"center"}}>
+            <main 
+                style={{width:"100%", display:"flex", flexDirection:"column", alignItems:"center"}}
+                id="get-listed-in-directory-form"
+            >
                 <PageHeroSection
                     mainHeading="List Your Business"
                     subHeading=""

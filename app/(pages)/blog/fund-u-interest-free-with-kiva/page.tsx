@@ -16,7 +16,10 @@ export default function KivaBlog(){
     ]
 
     return(
-        <main>
+        <main
+            id="kiva-blog-page"
+        >
+
             <PageHeroSection
                 eventHost="Boomin University"
                 mainHeading="Capital Without the Catch: What Small Business Owners Need to Know About Kiva Loans"
