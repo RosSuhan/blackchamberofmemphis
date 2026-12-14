@@ -5,7 +5,7 @@ export const theCharBar : MembersListType = {
     id : "the-char-bar",
     businessName : "The Char' Bar",
     bannerImage : "",
-    profileLogo : "Black-chamber-of-Memphis",
+    profileLogo : "the-char-bar",
     profileDescription : "The Char’ Bar is a locally owned Memphis charcuterie and event catering business specialising in handcrafted charcuterie boards, elegant grazing tables and its signature Mobile Char’ Bar Cart. Serving weddings, corporate events, showers, birthdays and private celebrations, the business creates beautifully curated food displays designed to bring people together and make every occasion memorable.",
     profileCategory : [
         "food-dining-hospitality",
@@ -22,8 +22,21 @@ export const theCharBar : MembersListType = {
         'specialty food',
         'gourmet products'
     ],
-    profileBusinessDescription : ``,
-    gallery : [],
+    profileBusinessDescription : `
+        <p>The Char’ Bar is a locally owned charcuterie and grazing table business based in Memphis, Tennessee, creating memorable food experiences for celebrations, corporate gatherings and special occasions. With a belief that food should be more than just a meal, the business brings people together through thoughtfully prepared, visually appealing displays and personalised event experiences.</p>
+        <p>Specialising in handcrafted charcuterie boards, elegant grazing tables and its signature Mobile Char’ Bar Cart, The Char’ Bar offers a distinctive way to elevate gatherings of different sizes and styles. Its offerings are designed to complement the atmosphere and vision of each event, combining carefully selected ingredients with creative presentation and attention to detail.</p>
+        <p>Each charcuterie display is thoughtfully curated using premium meats, artisan cheeses, fresh fruits and gourmet accompaniments. The combination of flavours, textures and presentation creates an inviting experience that encourages guests to gather, connect and enjoy.</p>
+        <p>The business caters to a variety of occasions, including weddings, corporate events, birthdays, bridal showers, baby showers, nonprofit functions and private celebrations. Whether creating a beautiful grazing table as a centrepiece or bringing the Mobile Char’ Bar Cart to an event, the team focuses on making the food experience a memorable part of the occasion.</p>
+        <p>What distinguishes The Char’ Bar is its commitment to quality, creativity and personalised service. Each display is designed with the client's event, preferences and overall vision in mind, allowing the food presentation to complement the occasion rather than simply serve as refreshments.</p>
+        <p>From intimate celebrations to larger gatherings, The Char’ Bar combines handcrafted selections, elegant styling and thoughtful service to create experiences guests can enjoy and remember.</p>
+        <p>Through its passion for food, creativity and bringing people together, The Char’ Bar adds a distinctive touch to Memphis events, making every gathering an opportunity to connect over beautifully presented food.</p>`,
+    gallery : [
+        {image: '/members/the-char-bar/img-7117.webp', alt: "A platter from The Char' Bar, ready for a function", width: 1320, height: 865 },
+        {image: '/members/the-char-bar/img-7118.webp', alt: "A platter from The Char' Bar, ready for a function", width: 1320, height: 970 },
+        {image: '/members/the-char-bar/img-7162.webp', alt: "A platter from The Char' Bar, ready for a function", width: 3024, height: 4032 },
+        {image: '/members/the-char-bar/img-7245.webp', alt: "A platter from The Char' Bar, ready for a function", width: 4284, height: 5712 },
+        {image: '/members/the-char-bar/img-7427.webp', alt: "A platter from The Char' Bar, ready for a function", width: 1402, height: 1122 }
+    ],
     businessHours : [],
     addressLink : "https://share.google/7CGb2il0LF6RUxgZH",
     address : "5349 SILVER STONE DR Memphis 38125",
