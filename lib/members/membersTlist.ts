@@ -56,8 +56,10 @@ import { theTubExpert } from './(t)/theTubExpert'
 import { tinyTravelers } from './(t)/tinyTravelers'
 import { trueFellowshipMinisries } from './(t)/trueFellowshipMinistires'
 import { theAvenueDowntownEventVenue } from './(t)/theAvenueDowntownEventVenue'
+import { theCharBar } from './(t)/theCharBar'
 
 export const membersTlist = [
+    theCharBar,
     tinyTravelers,
     theTubExpert,
     terraFirmaConsulting,

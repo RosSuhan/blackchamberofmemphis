@@ -8,8 +8,10 @@ import { holyCityChurchOfGod } from './(h)/holyCityChurchOfGod'
 import { hustleHarder } from './(h)/hustleHarder'
 import { hillboyz } from './(h)/hillboyz'
 import { hrSolutionsConsulting } from './(h)/hrSolutionsConsulting'
+import { highValueLivingg } from './(h)/highValueLivingg'
 
 export const membersHlist = [
+    highValueLivingg,
     hrSolutionsConsulting,
     hqDirect,
     hotworxEdgeDistrict,

@@ -52,7 +52,7 @@ export default function ShareButton({
             />
 
             <span>
-                {/* {shareStatus === 'copied' ? 'Link Copied' : 'Share'} */}
+                {shareStatus === 'copied' ? 'Link Copied' : 'Share'}
             </span>
         </button>
     )
