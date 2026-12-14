@@ -32,10 +32,10 @@ export const theCharBar : MembersListType = {
         <p>Through its passion for food, creativity and bringing people together, The Char’ Bar adds a distinctive touch to Memphis events, making every gathering an opportunity to connect over beautifully presented food.</p>`,
     gallery : [
         {image: '/members/the-char-bar/img-7117.webp', alt: "A platter from The Char' Bar, ready for a function", width: 1320, height: 865 },
-        {image: '/members/the-char-bar/img-7118.webp', alt: "A platter from The Char' Bar, ready for a function", width: 1320, height: 970 },
-        {image: '/members/the-char-bar/img-7162.webp', alt: "A platter from The Char' Bar, ready for a function", width: 3024, height: 4032 },
         {image: '/members/the-char-bar/img-7245.webp', alt: "A platter from The Char' Bar, ready for a function", width: 4284, height: 5712 },
-        {image: '/members/the-char-bar/img-7427.webp', alt: "A platter from The Char' Bar, ready for a function", width: 1402, height: 1122 }
+        {image: '/members/the-char-bar/img-7427.webp', alt: "A platter from The Char' Bar, ready for a function", width: 1402, height: 1122 },
+        {image: '/members/the-char-bar/img-7162.webp', alt: "A platter from The Char' Bar, ready for a function", width: 3024, height: 4032 },
+        {image: '/members/the-char-bar/img-7118.webp', alt: "A platter from The Char' Bar, ready for a function", width: 1320, height: 970 },
     ],
     businessHours : [],
     addressLink : "https://share.google/7CGb2il0LF6RUxgZH",
