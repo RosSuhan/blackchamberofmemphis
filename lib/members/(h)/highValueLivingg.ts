@@ -5,8 +5,8 @@ export const highValueLivingg : MembersListType = {
     id : "high-value-livingg",
     businessName : "High Value Livingg",
     bannerImage : "",
-    profileLogo : "Black-chamber-of-Memphis",
-    profileDescription : "High Value Livingg is a Memphis-based housing provider offering affordable, supportive and furnished housing solutions designed to promote stability, dignity and independent living. Through community-centered housing programs, the organization serves eligible seniors, veterans, returning citizens and other individuals experiencing housing insecurity, as well as professionals seeking quality furnished accommodations in the Memphis Metro area.",
+    profileLogo : "high-value-livingg",
+    profileDescription : "High Value Livingg is an independent housing program for ambulatory persons aged 50 and older, including seniors, veterans, retirees, returning citizens and people living with HIV. Based in Memphis, Tennessee, the program offers affordable, community-centered homes that encourage stability, dignity and independent living.",
     profileCategory : [
         "accommodation",
     ],
@@ -24,7 +24,12 @@ export const highValueLivingg : MembersListType = {
         'corporate housing',
         'furnished housing'
     ],
-    profileBusinessDescription : ``,
+    profileBusinessDescription : `
+        <p>High Value Livingg is a Memphis-based independent housing program focused on providing affordable, community-centered homes for ambulatory persons aged 50 and older. Founded by Ladonna R. Tardy, Founder and CEO of HVH Holdings, LLC (DBA High Value Livingg), the organization is committed to bridging the gap between housing insecurity and independent living.</p>
+        <p>The program serves a range of individuals, including seniors, veterans, retirees, returning citizens and people living with HIV. Its housing opportunities are designed for eligible adults who meet the program's requirements. With an emphasis on affordability, dignity and belonging, High Value Livingg aims to offer residents more than a place to stay—a home environment where they can maintain their independence and feel part of a community.</p>
+        <p>High Value Livingg also offers specialised housing options for veterans and individuals returning to the community after incarceration. Its Luxe Housing division provides furnished accommodations for travelling healthcare professionals and corporate clients seeking comfortable short- or mid-term housing in the Memphis Metro area.</p>
+        <p>Alongside its housing programs, High Value Livingg operates <strong>High Value LifeReady</strong>, an educational division that teaches practical routines, money management, communication and independent living skills.</p>
+        <p>Guided by the belief that everyone deserves a place to belong, High Value Livingg brings together housing opportunities and practical education to encourage stability, confidence and independent living. Through its different offerings, the organisation seeks to create welcoming living environments while helping individuals build the everyday skills that support independent lives.</p>`,
     gallery : [
         // {image : "", alt : "", width : 100, height: 100}
     ],
@@ -42,13 +47,13 @@ export const highValueLivingg : MembersListType = {
     email : "Kristle.highvaluelivingg@gmail.com",
     website : "highvaluelivingg.com",
     telNumber : "5393525838",
-    facebook : "",
+    facebook : "https://www.facebook.com/groups/1117369084136817/",
     instagram : "https://www.instagram.com/_highvaluelivingg/",
     youtube : "https://www.youtube.com/@HighValueLivingg",
     linkedIn : "",
     linktree : "",
     twitter: "",
-    tiktok : "",
+    tiktok : "https://www.tiktok.com/@ladonnartardy",
     pinterest : "",
     offering : `
         <ul style="text-align: left">
