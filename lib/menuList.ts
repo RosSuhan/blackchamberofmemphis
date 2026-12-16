@@ -77,9 +77,6 @@ export const menuList : NavigationMenuItem[] = [
                 path: '/memphis-ten'
             },
             {
-                name: 'Boomin-U',
-                path: '/events/boomin'
-            },{
                 name: 'Business Booster',
                 path: '/programs/bba-business-booster'
             }
@@ -92,6 +89,9 @@ export const menuList : NavigationMenuItem[] = [
             {
                 name : 'Partnerships',
                 path : '/partnerships'
+            },{
+                name: 'Boomin-U',
+                path: '/events/boomin'
             },{
                 name : 'Memphis-Shelby County Film Commission',
                 path : '/partnerships/memphis-shelby-county-film-commission'
