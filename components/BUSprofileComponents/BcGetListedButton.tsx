@@ -39,7 +39,7 @@ export default function BcGetListedButton(){
             <div
                 className={clsx(eventsBlock ? style.eventsBlockDiv : style.hide)}
             >
-                <Link
+                {/* <Link
                     href={`/events/symposium`}
                     className={style.bcGetListedEventsButton}
                 >
@@ -53,7 +53,7 @@ export default function BcGetListedButton(){
                     >
                         October 2, 2026
                     </span>
-                </Link>
+                </Link> */}
                 {filteredEvents.map((event, index) => (
                     <Link
                         key={index}
