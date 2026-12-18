@@ -31,7 +31,18 @@ export const highValueLivingg : MembersListType = {
         <p>Alongside its housing programs, High Value Livingg operates <strong>High Value LifeReady</strong>, an educational division that teaches practical routines, money management, communication and independent living skills.</p>
         <p>Guided by the belief that everyone deserves a place to belong, High Value Livingg brings together housing opportunities and practical education to encourage stability, confidence and independent living. Through its different offerings, the organisation seeks to create welcoming living environments while helping individuals build the everyday skills that support independent lives.</p>`,
     gallery : [
-        // {image : "", alt : "", width : 100, height: 100}
+        {image : "img-0729-1.webp", alt : "High Value Livingg interior image of home", width : 2048, height: 1536},
+        {image : "img-0764-1.webp", alt : "High Value Livingg interior image of home", width : 1536, height: 2048},
+        {image : "img-0766-1.webp", alt : "High Value Livingg interior image of home", width : 1536, height: 2048},
+        {image : "img-0767-1.webp", alt : "High Value Livingg interior image of home", width : 1536, height: 2048},
+        {image : "img-0768-1.webp", alt : "High Value Livingg interior image of home", width : 1536, height: 2048},
+        {image : "img-1283-1.webp", alt : "High Value Livingg interior image of home", width : 1536, height: 2048},
+        {image : "img-1295-1.webp", alt : "High Value Livingg interior image of home", width : 1536, height: 2048},
+        {image : "img-1299-1.webp", alt : "High Value Livingg interior image of home", width : 1536, height: 2048},
+        {image : "img-1301-1.webp", alt : "High Value Livingg interior image of home", width : 1536, height: 2048},
+        {image : "img-1317-1.webp", alt : "High Value Livingg interior image of home", width : 1536, height: 2048},
+        {image : "img-1318-1.webp", alt : "High Value Livingg interior image of home", width : 1536, height: 2048},
+        {image : "img-1321-1.webp", alt : "High Value Livingg interior image of home", width : 1536, height: 2048}
     ],
     businessHours : [
         // { day : "Monday", hours : ''},
