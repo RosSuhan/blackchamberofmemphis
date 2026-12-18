@@ -57,8 +57,10 @@ import { tinyTravelers } from './(t)/tinyTravelers'
 import { trueFellowshipMinisries } from './(t)/trueFellowshipMinistires'
 import { theAvenueDowntownEventVenue } from './(t)/theAvenueDowntownEventVenue'
 import { theCharBar } from './(t)/theCharBar'
+import { thyGloryClothing } from './(t)/thyGloryClothing'
 
 export const membersTlist = [
+    thyGloryClothing,
     theCharBar,
     tinyTravelers,
     theTubExpert,
