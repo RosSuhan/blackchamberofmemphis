@@ -11,8 +11,10 @@ import { dj1luvEntertainment } from './(d)/dj1luvEntertainment'
 import { dreamTeamRealtyCo } from './(d)/dreamTeamRealtyCo'
 import { downtownMemphisCommission } from './(d)/downtownMemphisCommission'
 import { doorOfHope } from './(d)/doorOfHope'
+import { dorothyJeansCateringEvents } from './(d)/dorothyJeansCateringEvents'
 
 export const membersDlist = [
+        dorothyJeansCateringEvents,
         doorOfHope,
         downtownMemphisCommission,
         dreamTeamRealtyCo,
