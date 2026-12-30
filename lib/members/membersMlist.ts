@@ -18,8 +18,10 @@ import { memphisShelbyCountyFilm } from './(m)/memphisShelbyCountyFilm'
 import { midSouthEducationBehavior } from './(m)/midSouthEducation&BehaviorSolutions'
 import { mobiMedPlus } from './(m)/mobiMedPlus'
 import { myPainIsMyPower } from './(m)/myPainIsMyPower'
+import { midsouthRedeemersGroup } from './(m)/midsouthRedeemersGroup'
 
 export const membersMlist = [
+    midsouthRedeemersGroup,
     mobiMedPlus,
     midSouthEducationBehavior,
     memphisShelbyCountyFilm,
